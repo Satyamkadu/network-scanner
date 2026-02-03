@@ -1,0 +1,4 @@
+netscan/
+__pycache__/
+*.pyc
+.env
